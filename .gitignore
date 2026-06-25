@@ -3,7 +3,6 @@
 *.pth
 settings.json
 .vscode/
-logs*
 output/
 __pycache__/
 *.json

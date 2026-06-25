@@ -63,6 +63,7 @@ python train.py
 <!-- ![训练损失与精度曲线图](./logs_L12_H768_A12/train_log_L12_H768_A12.png)  
 *训练损失与精度曲线图* -->
 <figure align="center">
+    <!-- <img src="./train_log_L12_H768_A12.png" alt="训练损失与精度曲线图" width="1500"> -->
     <img src="./logs_L12_H768_A12/train_log_L12_H768_A12.png" alt="训练损失与精度曲线图" width="1500">
     <figcaption>训练损失与精度曲线图</figcaption>
 </figure>
