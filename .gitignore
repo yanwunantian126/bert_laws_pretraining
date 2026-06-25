@@ -1,0 +1,7 @@
+*.txt
+*_cleaned.json
+*.pth
+settings.json
+.vscode/
+logs*
+output/
